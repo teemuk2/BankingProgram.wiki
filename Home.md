@@ -3,7 +3,7 @@ Welcome to the BankingProgram wiki!
 ![interface1](https://raw.githubusercontent.com/teemuk2/BankingProgram/master/default%20state.JPG)
 ![interface2](https://github.com/teemuk2/BankingProgram/blob/master/action%20state.JPG)
 
-The purpose of the program is to make simple banking easy to use for multiple accounts. The goal is to make the program as efficient and simple.
+The purpose of the program is to make simple banking easy to use for multiple accounts. The goal is to make the program efficient and simple.
 
 The program is a banking program that allows you to make withdrawals or deposit money for user accounts. You can create new users, switch between users and delete users. Accounts are tracked with SQL and changes made to accounts or their account balance are saved.
 

@@ -1,7 +1,7 @@
 Welcome to the BankingProgram wiki!
 
-![](https://imgur.com/a/FK3hDx0)
-![](https://imgur.com/a/wSKLFy1)
+![interface1](https://raw.githubusercontent.com/teemuk2/BankingProgram/master/default%20state.JPG)
+![interface2](https://github.com/teemuk2/BankingProgram/blob/master/action%20state.JPG)
 
 The purpose of the program is to make simple banking easy to use for multiple accounts. The goal is to make the program as efficient and simple.
 
